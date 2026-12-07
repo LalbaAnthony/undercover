@@ -1,7 +1,12 @@
 <template>
   <footer>
-    <p class="text-center text-light-gray text-sm p-2">{{ VITE_APP_NAME }} par {{ VITE_APP_AUTHOR_NAME }}<br>
-      Version {{ VITE_APP_VERSION }}</p>
+    <p class="text-center text-light-gray text-sm p-2">
+      {{ VITE_APP_NAME }} par
+      <a :href="VITE_APP_AUTHOR_URL" target="_blank" class="text-secondary hover:underline">
+        {{ VITE_APP_AUTHOR_NAME }}
+      </a><br>
+      Version {{ VITE_APP_VERSION }}
+    </p>
     <div class="text-center text-light-gray text-sm p-2">
       <router-link to="/rules" class="text-secondary text-md hover:underline">Règles</router-link>
       <span class="text-gray">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
@@ -16,6 +21,7 @@
 <script setup>
 import { VITE_APP_NAME } from '../../config';
 import { VITE_APP_AUTHOR_NAME } from '../../config';
+import { VITE_APP_AUTHOR_URL } from '../../config';
 import { VITE_APP_VERSION } from '../../config';
 import { useUndercoverStore } from '@/stores/undercover'
 import { VITE_GIT_REPO } from '../../config'

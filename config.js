@@ -2,6 +2,7 @@ export const VITE_APP_SHORT_NAME = 'Undercover';
 export const VITE_APP_NAME = 'Undercover';
 export const VITE_APP_COMPANY_NAME = 'Undercover';
 export const VITE_APP_AUTHOR_NAME = 'Anthony Lalba';
+export const VITE_APP_AUTHOR_URL = 'https://anthonylalba.com/';
 export const VITE_APP_DESCRIPTION = 'Undercover';
 export const VITE_APP_THEME_COLOR = '0E133C';
 export const VITE_APP_BG_COLOR = '0E133C';
